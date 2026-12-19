@@ -35,8 +35,8 @@ In my notes:
 - [Finding correctness bugs in a regexp engine I did not write](https://github.com/debugactiveprocess/notes/blob/main/Differential-Testing-a-Regexp-Engine.md)
 - [Reverse engineering Kestrel, a Linux proxy and DDoS bot](https://github.com/debugactiveprocess/notes/blob/main/Reverse-Engineering-Kestrel-Linux-Bot.md)
 - [How two Android bankers stop static analysis before it starts](https://github.com/debugactiveprocess/notes/blob/main/Android-APK-Anti-Analysis-Parser-Gaps.md)
-- [Rules that die in silence: eight habits from the mistakes in 80,000 public YARA rules](https://github.com/debugactiveprocess/notes/blob/main/YARA-Rules-That-Die-in-Silence.md)
 - [What clean and packed samples say about section entropy](https://github.com/debugactiveprocess/notes/blob/main/Packer-Detection-With-Section-Entropy.md)
+- [Rules that die in silence: eight habits from the mistakes in 80,000 public YARA rules](https://github.com/debugactiveprocess/notes/blob/main/YARA-Rules-That-Die-in-Silence.md)
 
 More in [notes](https://github.com/debugactiveprocess/notes) and on my [blog](https://debugactiveprocess.medium.com/).
 
