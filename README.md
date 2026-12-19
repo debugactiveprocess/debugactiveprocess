@@ -30,15 +30,15 @@ On the official YARA-X blog:
 - [Hunting Android malware with the DEX module in YARA-X](https://virustotal.github.io/yara-x/blog/hunting-android-malware-with-the-dex-module-in-yara-x/)
 - [What YARA-X assumes about its inputs](https://virustotal.github.io/yara-x/blog/what-yara-x-assumes-about-its-inputs/)
 
-In my notes:
+On my [notes blog](https://debugactiveprocess.github.io/notes/):
 
-- [Finding correctness bugs in a regexp engine I did not write](https://github.com/debugactiveprocess/notes/blob/main/Differential-Testing-a-Regexp-Engine.md)
-- [Reverse engineering Kestrel, a Linux proxy and DDoS bot](https://github.com/debugactiveprocess/notes/blob/main/Reverse-Engineering-Kestrel-Linux-Bot.md)
-- [How two Android bankers stop static analysis before it starts](https://github.com/debugactiveprocess/notes/blob/main/Android-APK-Anti-Analysis-Parser-Gaps.md)
-- [What clean and packed samples say about section entropy](https://github.com/debugactiveprocess/notes/blob/main/Packer-Detection-With-Section-Entropy.md)
-- [Rules that die in silence: eight habits from the mistakes in 80,000 public YARA rules](https://github.com/debugactiveprocess/notes/blob/main/YARA-Rules-That-Die-in-Silence.md)
+- [Finding correctness bugs in a regexp engine I did not write](https://debugactiveprocess.github.io/notes/Differential-Testing-a-Regexp-Engine.html)
+- [Reverse engineering Kestrel, a Linux proxy and DDoS bot](https://debugactiveprocess.github.io/notes/Reverse-Engineering-Kestrel-Linux-Bot.html)
+- [How two Android bankers stop static analysis before it starts](https://debugactiveprocess.github.io/notes/Android-APK-Anti-Analysis-Parser-Gaps.html)
+- [What clean and packed samples say about section entropy](https://debugactiveprocess.github.io/notes/Packer-Detection-With-Section-Entropy.html)
+- [Rules that die in silence: eight habits from the mistakes in 80,000 public YARA rules](https://debugactiveprocess.github.io/notes/YARA-Rules-That-Die-in-Silence.html)
 
-More in [notes](https://github.com/debugactiveprocess/notes) and on my [blog](https://debugactiveprocess.medium.com/).
+More on the [notes blog](https://debugactiveprocess.github.io/notes/) and on [Medium](https://debugactiveprocess.medium.com/).
 
 ## Academic papers
 
@@ -52,4 +52,4 @@ In Portuguese.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ialle-teixeira-6a2299451/) · [Blog](https://debugactiveprocess.medium.com/)
+[LinkedIn](https://www.linkedin.com/in/ialle-teixeira-6a2299451/) · [Notes](https://debugactiveprocess.github.io/notes/) · [Medium](https://debugactiveprocess.medium.com/)
