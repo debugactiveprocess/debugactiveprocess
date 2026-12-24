@@ -22,6 +22,7 @@ Part of my work is finding and fixing bugs in open-source security tools ([merge
 - [TweetFeed Threat Intelligence](https://splunkbase.splunk.com/app/10945): Splunk app published on Splunkbase. Turns the indicators of compromise that the security community shares on X/Twitter into daily, weekly and monthly intelligence views.
 - [MaldocTrace](https://github.com/debugactiveprocess/MaldocTrace): shows what a malicious document would do, without opening it. Emulates macros and scripts in a simulated Windows and reports the verdict, commands, payloads and IOCs. [Runs in the browser](https://debugactiveprocess.github.io/MaldocTrace/) too.
 - [Matriz Brasileira de Fraudes Financeiras](https://github.com/debugactiveprocess/brazil-financial-fraud-framework): open knowledge base of the tactics and techniques used in financial fraud in Brazil.
+- [splunk_hec](https://github.com/debugactiveprocess/duckdb-splunk-extension): DuckDB extension, accepted into the official [community extensions](https://duckdb.org/community_extensions/) repository. Sends the result of any query to the Splunk HTTP Event Collector with a single `COPY`, so the findings of a hunt done in DuckDB land in the SIEM with their own time, host and fields. `INSTALL splunk_hec FROM community;`
 - [Threat hunting with DuckDB](https://github.com/debugactiveprocess/threat-hunting-duckdb): slides, queries and synthetic data from the talk at 307c / Blue Team Village 2026 (in Portuguese).
 
 ## Writing
@@ -38,6 +39,7 @@ On my [notes blog](https://debugactiveprocess.github.io/notes/):
 - [How two Android bankers stop static analysis before it starts](https://debugactiveprocess.github.io/notes/Android-APK-Anti-Analysis-Parser-Gaps.html)
 - [What clean and packed samples say about section entropy](https://debugactiveprocess.github.io/notes/Packer-Detection-With-Section-Entropy.html)
 - [Rules that die in silence: eight habits from the mistakes in 80,000 public YARA rules](https://debugactiveprocess.github.io/notes/YARA-Rules-That-Die-in-Silence.html)
+- [From DuckDB to Splunk in one COPY: writing a DuckDB extension for the HTTP Event Collector](https://debugactiveprocess.github.io/notes/DuckDB-to-Splunk-in-One-COPY.html)
 
 More on the [notes blog](https://debugactiveprocess.github.io/notes/) and on [Medium](https://debugactiveprocess.medium.com/).
 
