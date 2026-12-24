@@ -19,6 +19,7 @@ Part of my work is finding and fixing bugs in open-source security tools ([merge
 
 ## Projects
 
+- [TweetFeed Threat Intelligence](https://splunkbase.splunk.com/app/10945): Splunk app published on Splunkbase. Turns the indicators of compromise that the security community shares on X/Twitter into daily, weekly and monthly intelligence views.
 - [MaldocTrace](https://github.com/debugactiveprocess/MaldocTrace): shows what a malicious document would do, without opening it. Emulates macros and scripts in a simulated Windows and reports the verdict, commands, payloads and IOCs. [Runs in the browser](https://debugactiveprocess.github.io/MaldocTrace/) too.
 - [Matriz Brasileira de Fraudes Financeiras](https://github.com/debugactiveprocess/brazil-financial-fraud-framework): open knowledge base of the tactics and techniques used in financial fraud in Brazil.
 - [Threat hunting with DuckDB](https://github.com/debugactiveprocess/threat-hunting-duckdb): slides, queries and synthetic data from the talk at 307c / Blue Team Village 2026 (in Portuguese).
